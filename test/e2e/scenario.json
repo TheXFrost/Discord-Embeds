@@ -1,0 +1,161 @@
+﻿[
+    {
+        "navigate":  "http://127.0.0.1:8765/test/copy-page.html"
+    },
+    {
+        "copy":  "local: x",
+        "expect":  "https://vxtwitter.com/username/status/123",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();const r=document.createRange();r.selectNodeContents(document.getElementById(\u0027x\u0027));getSelection().removeAllRanges();getSelection().addRange(r);})()"
+    },
+    {
+        "copy":  "local: x with ?s=20",
+        "expect":  "https://vxtwitter.com/IzayoiBlake/status/2131271619935125554",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();const r=document.createRange();r.selectNodeContents(document.getElementById(\u0027xq\u0027));getSelection().removeAllRanges();getSelection().addRange(r);})()"
+    },
+    {
+        "copy":  "local: two links in text",
+        "expect":  "Look: https://vxtwitter.com/a/status/1 and https://vxtwitter.com/b/status/2 ok",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();const r=document.createRange();r.selectNodeContents(document.getElementById(\u0027mixed\u0027));getSelection().removeAllRanges();getSelection().addRange(r);})()"
+    },
+    {
+        "copy":  "local: plain text",
+        "expect":  "Just some ordinary text.",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();const r=document.createRange();r.selectNodeContents(document.getElementById(\u0027plain\u0027));getSelection().removeAllRanges();getSelection().addRange(r);})()"
+    },
+    {
+        "copy":  "local: unsupported link",
+        "expect":  "https://example.com/page?x=1",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();const r=document.createRange();r.selectNodeContents(document.getElementById(\u0027other\u0027));getSelection().removeAllRanges();getSelection().addRange(r);})()"
+    },
+    {
+        "copy":  "local: already converted",
+        "expect":  "https://fixupx.com/a/status/1",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();const r=document.createRange();r.selectNodeContents(document.getElementById(\u0027done\u0027));getSelection().removeAllRanges();getSelection().addRange(r);})()"
+    },
+    {
+        "copy":  "local: tiktok",
+        "expect":  "https://www.tnktok.com/@scout2015/video/6718335390845095173",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();const r=document.createRange();r.selectNodeContents(document.getElementById(\u0027tiktok\u0027));getSelection().removeAllRanges();getSelection().addRange(r);})()"
+    },
+    {
+        "copy":  "local: reddit",
+        "expect":  "https://vxreddit.com/r/pics/comments/abc123/some_title",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();const r=document.createRange();r.selectNodeContents(document.getElementById(\u0027reddit\u0027));getSelection().removeAllRanges();getSelection().addRange(r);})()"
+    },
+    {
+        "copy":  "local: bluesky",
+        "expect":  "https://bskye.app/profile/bsky.app/post/3l6oveex3ii2l",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();const r=document.createRange();r.selectNodeContents(document.getElementById(\u0027bsky\u0027));getSelection().removeAllRanges();getSelection().addRange(r);})()"
+    },
+    {
+        "copy":  "local: instagram",
+        "expect":  "https://www.uuinstagram.com/p/C1a2B3c4D5e/",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();const r=document.createRange();r.selectNodeContents(document.getElementById(\u0027insta\u0027));getSelection().removeAllRanges();getSelection().addRange(r);})()"
+    },
+    {
+        "copy":  "local: textarea",
+        "expect":  "https://vxtwitter.com/username/status/123",
+        "select":  "(()=\u003e{const t=document.getElementById(\u0027ta\u0027);t.focus();t.select();})()"
+    },
+    {
+        "copy":  "local: nothing selected (not a post)",
+        "expect":  "__SENTINEL__",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();getSelection().removeAllRanges();})()"
+    },
+    {
+        "navigate":  "https://x.com/IzayoiBlake/status/2131271619935125554",
+        "wait":  7000
+    },
+    {
+        "copy":  "x.com: nothing selected",
+        "expect":  "https://vxtwitter.com/IzayoiBlake/status/2131271619935125554",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();getSelection().removeAllRanges();})()"
+    },
+    {
+        "copy":  "x.com: page writeText",
+        "expect":  "https://vxtwitter.com/IzayoiBlake/status/2131271619935125554",
+        "run":  "navigator.clipboard.writeText(location.href.split(\u0027#\u0027)[0])"
+    },
+    {
+        "navigate":  "https://www.tiktok.com/@illit_official/video/7711967551223532801",
+        "wait":  8000
+    },
+    {
+        "copy":  "tiktok: nothing selected",
+        "expect":  "https://www.tnktok.com/@illit_official/video/7711967551223532801",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();getSelection().removeAllRanges();})()"
+    },
+    {
+        "copy":  "tiktok: page writeText",
+        "expect":  "https://www.tnktok.com/@illit_official/video/7711967551223532801",
+        "run":  "navigator.clipboard.writeText(location.href.split(\u0027#\u0027)[0])"
+    },
+    {
+        "navigate":  "https://www.reddit.com/r/pics/comments/1yhs2p0/oc_i_grew_a_giant_sequoia_tree/",
+        "wait":  7000
+    },
+    {
+        "copy":  "reddit: nothing selected",
+        "expect":  "https://vxreddit.com/r/pics/comments/1yhs2p0/oc_i_grew_a_giant_sequoia_tree",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();getSelection().removeAllRanges();})()"
+    },
+    {
+        "copy":  "reddit: page writeText",
+        "expect":  "https://vxreddit.com/r/pics/comments/1yhs2p0/oc_i_grew_a_giant_sequoia_tree",
+        "run":  "navigator.clipboard.writeText(location.href.split(\u0027#\u0027)[0])"
+    },
+    {
+        "navigate":  "https://bsky.app/profile/bsky.app/post/3n4dlnvtgi22g",
+        "wait":  7000
+    },
+    {
+        "copy":  "bluesky: nothing selected",
+        "expect":  "https://bskye.app/profile/bsky.app/post/3n4dlnvtgi22g",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();getSelection().removeAllRanges();})()"
+    },
+    {
+        "copy":  "bluesky: page writeText",
+        "expect":  "https://bskye.app/profile/bsky.app/post/3n4dlnvtgi22g",
+        "run":  "navigator.clipboard.writeText(location.href.split(\u0027#\u0027)[0])"
+    },
+    {
+        "navigate":  "https://www.instagram.com/reel/DgIq7HLDxrZ/",
+        "wait":  8000
+    },
+    {
+        "copy":  "instagram: nothing selected",
+        "expect":  "https://www.uuinstagram.com/reel/DgIq7HLDxrZ/",
+        "select":  "(()=\u003e{document.activeElement\u0026\u0026document.activeElement.blur\u0026\u0026document.activeElement.blur();getSelection().removeAllRanges();})()"
+    },
+    {
+        "copy":  "instagram: page writeText",
+        "expect":  "https://www.uuinstagram.com/reel/DgIq7HLDxrZ/",
+        "run":  "navigator.clipboard.writeText(location.href.split(\u0027#\u0027)[0])"
+    },
+    {
+        "copy":  "tiktok.com: page writeText of a video URL",
+        "run":  "navigator.clipboard.writeText(\u0027https://www.tiktok.com/@illit_official/video/7711967551223532801?is_from_webapp=1\u0027)",
+        "expect":  "https://www.tnktok.com/@illit_official/video/7711967551223532801"
+    },
+    {
+        "copy":  "tiktok.com: page writeText of a short link",
+        "run":  "navigator.clipboard.writeText(\u0027https://vm.tiktok.com/ZN8aUY3HA/\u0027)",
+        "expect":  "https://tnktok.com/t/ZN8aUY3HA/"
+    },
+    {
+        "navigate":  "https://x.com/IzayoiBlake/status/2131271619935125554",
+        "wait":  7000
+    },
+    {
+        "eval":  "(()=\u003e{const b=document.querySelector(\u0027article [aria-label=\"Condividi\"], article [aria-label=\"Share\"], article [aria-label*=\"Condividi\"], article [aria-label*=\"Share post\"]\u0027); if(!b) return \u0027no share button\u0027; const r=b.getBoundingClientRect(); return JSON.stringify({x:r.x+r.width/2,y:r.y+r.height/2,label:b.getAttribute(\u0027aria-label\u0027)});})()"
+    },
+    {
+        "click":  "(()=\u003e{const b=document.querySelector(\u0027article [aria-label=\"Condividi\"], article [aria-label=\"Share\"]\u0027); if(!b) return null; const r=b.getBoundingClientRect(); return {x:r.x+r.width/2,y:r.y+r.height/2};})()",
+        "wait":  1200
+    },
+    {
+        "case":  "x.com: real Share \u003e Copia link click",
+        "clickCopy":  "(()=\u003e{const items=[...document.querySelectorAll(\u0027[role=\"menuitem\"]\u0027)]; const m=items.find(e=\u003e/copia link|copy link/i.test(e.textContent)); if(!m) return null; const r=m.getBoundingClientRect(); return {x:r.x+r.width/2,y:r.y+r.height/2};})()",
+        "expect":  "https://vxtwitter.com/IzayoiBlake/status/2131271619935125554"
+    }
+]

@@ -1,0 +1,44 @@
+DISCORD EMBED LINKS — INSTALLATION (Chrome, Edge, Opera)
+=======================================================
+(Istruzioni in italiano: INSTALLA.txt)
+
+When you copy an X, TikTok, Reddit, Bluesky or Instagram link, the extension
+turns it into a link that shows a preview (image/video) on Discord.
+
+INSTALL
+1. Extract the ZIP into a folder you will NOT delete, for example
+   Documents\Discord Embed Links
+   (Chrome runs the extension from that folder: if you move or delete it,
+   the extension stops working.)
+2. Open chrome://extensions (Edge: edge://extensions, Opera: opera://extensions).
+3. Turn on "Developer mode" (top right).
+4. Click "Load unpacked" and choose the "discord-embed-links" folder
+   (the one that contains manifest.json).
+5. Optional: pin it to the toolbar (puzzle icon -> pin).
+
+If Chrome says "Chrome recommends reviewing this extension", click "Keep":
+it happens with every extension installed outside the Chrome Web Store.
+
+HOW TO USE
+- Select a link and press Ctrl+C: it is converted, on any page.
+- The "Copy link" button of X, TikTok, Reddit, Bluesky, Instagram: converted.
+- On a post, Ctrl+C with nothing selected copies the page's embed link.
+- Address bar: Chrome does not let extensions access it.
+  Use Alt+Shift+L or the extension's popup.
+- Right-click a link -> "Copia link embed (Discord)".
+Change the shortcut at chrome://extensions/shortcuts.
+The extension's menus and settings are in Italian.
+
+UPDATE
+1. Download the new ZIP and extract it.
+2. Replace the contents of the same folder as before with the new files
+   (same folder: your settings are kept).
+3. In chrome://extensions press the reload icon on the extension's card.
+
+PRIVACY
+Everything happens on your computer. The extension only looks at the text you
+copy, at the moment you copy it, never reads the clipboard and sends no data.
+Converted links point to third-party services (vxtwitter, tnktok, vxreddit,
+bskye, uuinstagram) that Discord contacts to build the preview.
+
+Not affiliated with Discord, X, TikTok, Reddit, Bluesky or Instagram.

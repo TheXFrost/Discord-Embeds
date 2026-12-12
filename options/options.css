@@ -1,0 +1,10 @@
+main { max-width: 780px; margin: 8px auto 40px; }
+.note { margin: 12px 0 0; }
+.opt { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; }
+.opt .switch { margin-top: 2px; }
+.panel p { margin: 0 0 10px; }
+td select { min-width: 220px; }
+.header { padding-right: 28px; }
+.site-name { font-family: var(--tm-mono); letter-spacing: 0.08em; text-transform: uppercase; }
+.example { display: block; font: 11px var(--tm-mono); color: var(--tm-muted); margin-top: 2px; word-break: break-all; }
+.status { position: fixed; right: 16px; bottom: 12px; color: var(--tm-ok); }

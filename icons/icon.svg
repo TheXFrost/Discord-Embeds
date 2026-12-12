@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Source for icon16/32/48/128.png. XDRIFT "Grafite cremisi" + Cyberpunk:
+       black logo box with cut corners, crimson border, white link with red glow. -->
+  <defs>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feFlood flood-color="#e11d48" flood-opacity="0.95"/>
+      <feComposite in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Box: 22px cuts top-left and bottom-right -->
+  <polygon points="26,4 124,4 124,102 102,124 4,124 4,26" fill="#0d0d10" stroke="#e11d48" stroke-width="7" stroke-linejoin="miter"/>
+  <!-- Link glyph (same as the popup header), 24-unit grid scaled to the box -->
+  <g filter="url(#glow)" transform="translate(64 64) scale(4.6) translate(-12 -12)" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="square">
+    <path d="M10 14l4-4M8.5 11.5l-2 2a3 3 0 0 0 4 4l2-2M15.5 12.5l2-2a3 3 0 0 0-4-4l-2 2"/>
+  </g>
+</svg>

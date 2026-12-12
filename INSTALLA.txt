@@ -1,0 +1,43 @@
+DISCORD EMBED LINKS — INSTALLAZIONE (Chrome, Edge, Opera)
+==========================================================
+(English instructions: INSTALL.txt)
+
+Quando copi un link di X, TikTok, Reddit, Bluesky o Instagram, l'estensione
+lo trasforma in un link che su Discord mostra l'anteprima (immagine/video).
+
+INSTALLAZIONE
+1. Estrai lo ZIP in una cartella che NON cancellerai, per esempio
+   Documenti\Discord Embed Links
+   (Chrome legge l'estensione da quella cartella: se la sposti o la elimini,
+   l'estensione smette di funzionare.)
+2. Apri chrome://extensions (Edge: edge://extensions, Opera: opera://extensions).
+3. Attiva "Modalita' sviluppatore" (in alto a destra).
+4. Clicca "Carica estensione non pacchettizzata" e scegli la cartella
+   "discord-embed-links" (quella che contiene manifest.json).
+5. Facoltativo: fissala alla barra (icona del puzzle -> puntina).
+
+Se Chrome mostra "Chrome consiglia di esaminare questa estensione", clicca
+"Conserva": succede con tutte le estensioni installate fuori dal Chrome Web Store.
+
+COME SI USA
+- Seleziona un link e premi Ctrl+C: viene convertito, in qualsiasi pagina.
+- Pulsante "Copia link" di X, TikTok, Reddit, Bluesky, Instagram: convertito.
+- Su un post, Ctrl+C senza selezionare niente copia il link embed della pagina.
+- Barra degli indirizzi: Chrome non la rende accessibile alle estensioni.
+  Usa Alt+Shift+L oppure il popup dell'estensione.
+- Tasto destro su un link -> "Copia link embed (Discord)".
+La scorciatoia si cambia da chrome://extensions/shortcuts.
+
+AGGIORNARE
+1. Scarica il nuovo ZIP ed estrailo.
+2. Sostituisci il contenuto della cartella di prima con quello nuovo
+   (stessa cartella: le impostazioni restano).
+3. In chrome://extensions premi l'icona di ricarica sulla scheda dell'estensione.
+
+PRIVACY
+Tutto avviene sul tuo computer. L'estensione legge solo il testo che copi,
+nel momento in cui lo copi, non legge mai gli appunti e non invia dati a nessuno.
+I link convertiti puntano a servizi di terzi (vxtwitter, tnktok, vxreddit,
+bskye, uuinstagram) che Discord contatta per creare l'anteprima.
+
+Non affiliata a Discord, X, TikTok, Reddit, Bluesky o Instagram.

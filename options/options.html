@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <title>Discord Embed Links — Impostazioni</title>
+    <link rel="stylesheet" href="../ui/theme.css">
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="square"><path d="M10 14l4-4M8.5 11.5l-2 2a3 3 0 0 0 4 4l2-2M15.5 12.5l2-2a3 3 0 0 0-4-4l-2 2"/></svg>
+      </div>
+      <h1>Discord Embed Links</h1>
+      <span class="sub" id="version"></span>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>Siti e servizi</h2>
+        <table>
+          <thead><tr><th style="width:44px"></th><th>Sito</th><th>Servizio embed</th><th style="width:70px">Attivo</th></tr></thead>
+          <tbody id="sites"></tbody>
+        </table>
+        <p class="small muted note">I servizi sono gestiti da terzi e possono smettere di funzionare. Verificati il 12/12/2026 controllando i tag di anteprima che leggono i bot (non l'anteprima in Discord).</p>
+      </section>
+
+      <section class="panel">
+        <h2>Copia</h2>
+        <label class="opt">
+          <span class="switch"><input type="checkbox" id="emptyCopy"><span></span></span>
+          <span><b>Ctrl+C senza selezione copia il link del post</b><br>
+          <span class="small muted">Su una pagina di un post supportato, se non hai selezionato niente, Ctrl+C copia il link embed della pagina. Normalmente Ctrl+C senza selezione non fa nulla.</span></span>
+        </label>
+      </section>
+
+      <section class="panel">
+        <h2>Scorciatoia</h2>
+        <p>Copia il link embed della pagina corrente: <kbd id="shortcut">—</kbd></p>
+        <p class="small muted">Utile dopo aver copiato dalla barra degli indirizzi, che Chrome non lascia modificare alle estensioni. Puoi cambiarla o toglierla dalle impostazioni delle scorciatoie di Chrome.</p>
+        <button id="shortcuts" class="btn">Cambia scorciatoia</button>
+      </section>
+
+      <section class="panel">
+        <h2>Cosa viene convertito</h2>
+        <table class="small">
+          <thead><tr><th>Modo di copiare</th><th>Risultato</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>C</kbd> su testo selezionato, in qualsiasi pagina</td><td class="ok">Automatico</td></tr>
+            <tr><td>Pulsante "Copia link" di X, TikTok, Reddit, Bluesky, Instagram</td><td class="ok">Automatico</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>C</kbd> senza selezione su un post</td><td class="ok">Automatico (opzione sopra)</td></tr>
+            <tr><td>Menu tasto destro "Copia indirizzo link" di Chrome</td><td class="warn">Non intercettabile: usa "Copia link embed (Discord)" nello stesso menu</td></tr>
+            <tr><td>Barra degli indirizzi</td><td class="warn">Non intercettabile: usa la scorciatoia o il popup</td></tr>
+            <tr><td>Pagine chrome://, Chrome Web Store, visualizzatore PDF</td><td class="err">Le estensioni non possono agire</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <div id="status" class="small mono status" role="status"></div>
+    </main>
+
+    <script src="../src/rewrite.js"></script>
+    <script src="../ui/settings.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <title>Discord Embed Links</title>
+    <link rel="stylesheet" href="../ui/theme.css">
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="square"><path d="M10 14l4-4M8.5 11.5l-2 2a3 3 0 0 0 4 4l2-2M15.5 12.5l2-2a3 3 0 0 0-4-4l-2 2"/></svg>
+      </div>
+      <h1>Embed Links</h1>
+      <span class="sub" id="version"></span>
+    </header>
+
+    <section class="panel">
+      <h2>Pagina corrente</h2>
+      <div id="site" class="small muted">—</div>
+      <div id="out" class="link-out empty">Questa pagina non è un post supportato.</div>
+      <button id="copy" class="btn block" disabled>Copia link embed</button>
+      <div id="status" class="small status" role="status"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Siti attivi</h2>
+      <div id="sites"></div>
+    </section>
+
+    <section class="panel tips small">
+      <h2>Come si usa</h2>
+      <p><kbd>Ctrl</kbd>+<kbd>C</kbd> su un link selezionato in qualsiasi pagina: viene convertito.</p>
+      <p><kbd>Ctrl</kbd>+<kbd>C</kbd> senza selezione su un post: copia il link embed della pagina.</p>
+      <p>Barra degli indirizzi: Chrome non la rende accessibile alle estensioni. Usa <kbd id="shortcut">—</kbd> o questo popup.</p>
+      <div class="row">
+        <button id="options" class="btn secondary">Impostazioni</button>
+        <button id="shortcuts" class="btn secondary">Scorciatoie</button>
+      </div>
+    </section>
+
+    <script src="../src/rewrite.js"></script>
+    <script src="../ui/settings.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

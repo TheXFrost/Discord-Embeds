@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "Discord Embed Links",
+  "version": "0.2.0",
+  "description": "Converte i link copiati di X, TikTok, Reddit, Bluesky e Instagram in link con anteprima su Discord.",
+  "minimum_chrome_version": "116",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArguS+9Hj7JJCwq8Npkg5oCQXBySRNcMYhelJwGVoPmvE+LsvAD5bLP3Ky7GbyCTIDX1kBKYYwKMQN08X/Yf9Tf0qPlR7y+5M05ItwxzTEzamqHdRFAO2GXTqvW3boXBvOwLYbDKqJCV5e5Q0Rl4uJkpsD3j0X47dXV+mc2d9efmxgAbboWamZAEAII04lQ0H+HBaCNVfapT9eGkXAvYhz5Kki6rEQcKjTAsV1amS+NjfeEopEpQzdKOZgW8auA0OMvqBJwDHmqTsagps7KFb+cOx8/3I7si6oWrQ8iBnpae6hI4h9ZnkoUv9Z1mpZlSXBaXbaZjTh4Ua5VtG7Wxu5wIDAQAB",
+  "permissions": ["contextMenus", "clipboardWrite", "offscreen", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Discord Embed Links",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "commands": {
+    "copy-embed-link": {
+      "suggested_key": { "default": "Alt+Shift+L" },
+      "description": "Copia il link embed della pagina corrente"
+    }
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/rewrite.js", "src/content-copy.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true
+    },
+    {
+      "matches": [
+        "https://x.com/*", "https://*.x.com/*", "https://twitter.com/*", "https://*.twitter.com/*",
+        "https://www.tiktok.com/*", "https://www.reddit.com/*", "https://old.reddit.com/*",
+        "https://bsky.app/*", "https://www.instagram.com/*"
+      ],
+      "js": ["src/main-world.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
